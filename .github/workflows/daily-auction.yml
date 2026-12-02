@@ -1,4 +1,4 @@
-name: Daily A-share opening auction
+name: A股开盘竞价采集
 
 on:
   workflow_dispatch:
